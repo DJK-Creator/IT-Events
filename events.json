@@ -99,17 +99,6 @@
   "u": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2002219189494"
  },
  {
-  "n": "Tech & Business Networking in Sydney",
-  "d": "2026-12-16",
-  "t": "6:00 pm",
-  "s": "Sydney",
-  "v": "East Village Hotel",
-  "c": "Networking",
-  "p": null,
-  "m": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
-  "u": "https://www.eventbrite.com/e/tech-business-networking-in-sydney-tickets-2002219115272"
- },
- {
   "n": "Smart City Expo Sydney, Aus",
   "d": "2027-04-13",
   "t": "10:00 am",
@@ -141,5 +130,16 @@
   "p": null,
   "m": "AUSTRALIA'S LARGEST TECH EVENT. Data Centres ┃ AI ┃ Enterprise Tech. 9-10 November 2027. www.sydneytechexpo.com | www.techweek.sydney",
   "u": "https://www.eventbrite.com.au/e/sydney-tech-expo-tickets-1990778812017"
+ },
+ {
+  "n": "The Enterprise Tech, Cloud & AI Expo",
+  "d": "2027-11-09",
+  "t": "9:00 am",
+  "s": "Sydney",
+  "v": "ICC Sydney",
+  "c": "Expo",
+  "p": null,
+  "m": "The Enterprise Tech, Cloud & AI Expo ICC Sydney, 9-10 November 2027",
+  "u": "https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980"
  }
 ]
