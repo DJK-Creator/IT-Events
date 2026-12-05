@@ -1,16 +1,5 @@
 [
  {
-  "n": "Watsons Bay Tech Connect Express",
-  "d": "2026-12-04",
-  "t": "2:00 pm",
-  "s": "Watsons Bay",
-  "v": "Watsons Bay Library",
-  "c": "Workshop",
-  "p": null,
-  "m": "Tech Connect is a free, 20 minute, one-on-one tech support service provided by library volunteers for those with limited digital experience.",
-  "u": "https://www.eventbrite.com.au/e/watsons-bay-tech-connect-express-registration-1978202431725"
- },
- {
   "n": "Tech Founders & Investors: Pitch & Connect I Sydney",
   "d": "2026-12-08",
   "t": "6:00 pm",
@@ -86,6 +75,17 @@
   "p": null,
   "m": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Sydney",
   "u": "https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-ascent-valley-tickets-2004670033033"
+ },
+ {
+  "n": "Watsons Bay Tech Connect Express",
+  "d": "2026-12-11",
+  "t": "2:00 pm",
+  "s": "Watsons Bay",
+  "v": "Watsons Bay Library",
+  "c": "Workshop",
+  "p": null,
+  "m": "Tech Connect is a free, 20 minute, one-on-one tech support service provided by library volunteers for those with limited digital experience.",
+  "u": "https://www.eventbrite.com.au/e/watsons-bay-tech-connect-express-registration-1978202434734"
  },
  {
   "n": "Tech Networking Event by Startup Valley Sydney",
