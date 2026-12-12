@@ -1,36 +1,14 @@
 [
  {
-  "n": "Startup Tech & AI Networking in Sydney",
-  "d": "2026-12-11",
-  "t": "6:00 pm",
-  "s": "Sydney",
-  "v": "World Square Bar",
-  "c": "Networking",
+  "n": "Junior Science Academy: Summer 2026/2027",
+  "d": "2026-12-14",
+  "t": "8:30 am",
+  "s": "Macquarie University",
+  "v": "Junior Science Academy",
+  "c": "Workshop",
   "p": null,
-  "m": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Sydney.",
-  "u": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-sydney-tickets-2004670025009"
- },
- {
-  "n": "AI & Tech Networking Event in Sydney by Ascent Valley",
-  "d": "2026-12-11",
-  "t": "6:00 pm",
-  "s": "Sydney",
-  "v": "World Square Bar",
-  "c": "Networking",
-  "p": null,
-  "m": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Sydney",
-  "u": "https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-ascent-valley-tickets-2004670033033"
- },
- {
-  "n": "Future Proof Lab - Artificial Intelligence and Robotics in Modern Business",
-  "d": "2026-12-15",
-  "t": "6:00 pm",
-  "s": "Surry Hills",
-  "v": "Torrens University Australia, Sydney, Surry Hills campus",
-  "c": "Talk",
-  "p": null,
-  "m": "A meetup for those with their finger on the pulse of how technology will be changing business. This event is for everyone.",
-  "u": "https://www.eventbrite.com.au/e/future-proof-lab-artificial-intelligence-and-robotics-in-modern-business-tickets-1550094035989"
+  "m": "Exciting and educational hands-on classes where children explore, investigate and get creative.",
+  "u": "https://www.eventbrite.com.au/e/junior-science-academy-summer-20262027-tickets-2004404531912"
  },
  {
   "n": "Tech Networking Event by Startup Valley Sydney",
@@ -44,15 +22,81 @@
   "u": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2002219189494"
  },
  {
-  "n": "Watsons Bay Tech Connect Express",
-  "d": "2027-01-15",
-  "t": "2:00 pm",
-  "s": "Watsons Bay",
-  "v": "Watsons Bay Library",
+  "n": "Startups & Networking in Sydney",
+  "d": "2026-12-16",
+  "t": "6:00 pm",
+  "s": "Sydney",
+  "v": "East Village Hotel",
+  "c": "Networking",
+  "p": null,
+  "m": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
+  "u": "https://www.eventbrite.com/e/startups-networking-in-sydney-tickets-2002219183476"
+ },
+ {
+  "n": "FRI 18 DEC - INT GUEST DJ TERRY @ WAO SUPERCLUB",
+  "d": "2026-12-18",
+  "t": "9:30 pm",
+  "s": "Sydney",
+  "v": "ivy precinct",
+  "c": "Tech",
+  "p": null,
+  "m": "AUSTRALIA'S BIGGEST CLUB BRAND presents SYDNEY’S BIGGEST FRIDAY NIGHT",
+  "u": "https://www.eventbrite.com.au/e/fri-18-dec-int-guest-dj-terry-wao-superclub-tickets-2004981979072"
+ },
+ {
+  "n": "All Event Cruises | Christmas Eve Boat Party | 360° Sky Deck",
+  "d": "2026-12-24",
+  "t": "7:30 pm",
+  "s": "Sydney",
+  "v": "King Street Wharf 9",
+  "c": "Christmas",
+  "p": null,
+  "m": "Four hours on Sydney Harbour aboard MV Calmer. Three levels, two DJ decks, open-air sky deck. Christmas Eve, from King Street Wharf.",
+  "u": "https://www.eventbrite.com.au/e/all-event-cruises-christmas-eve-boat-party-360-sky-deck-tickets-1999121053887"
+ },
+ {
+  "n": "SAT 26 DEC -  LOL SATURDAYS @ PLAZA HOTEL",
+  "d": "2026-12-26",
+  "t": "9:30 pm",
+  "s": "Sydney",
+  "v": "Plaza Hotel Sydney",
+  "c": "EDM / Electronic",
+  "p": null,
+  "m": "SYDNEY’S NEWEST & BIGGEST SATURDAY NIGHT EXPERIENCE!",
+  "u": "https://www.eventbrite.com.au/e/sat-26-dec-lol-saturdays-plaza-hotel-tickets-2005025784094"
+ },
+ {
+  "n": "SATURDAY 26 DEC | BADDIE NIGHT: BOXING DAY @ LIV SYDNEY NIGHTCLUB",
+  "d": "2026-12-26",
+  "t": "10:30 pm",
+  "s": "Sydney",
+  "v": "644 George St",
+  "c": "EDM / Electronic",
+  "p": null,
+  "m": "Bring your friends and enjoy baddie anthems all night: pop remixes, tech house, hardstyle and techno!",
+  "u": "https://www.eventbrite.com.au/e/saturday-26-dec-baddie-night-boxing-day-liv-sydney-nightclub-tickets-2005217534625"
+ },
+ {
+  "n": "School Holiday Workshop: 3D Printing (8 years+)",
+  "d": "2027-01-13",
+  "t": "10:30 am",
+  "s": "Hurstville",
+  "v": "Hurstville Library and Service Centre",
   "c": "Workshop",
   "p": null,
-  "m": "Tech Connect is a free, 20 minute, one-on-one tech support service provided by library volunteers for those with limited digital experience.",
-  "u": "https://www.eventbrite.com.au/e/watsons-bay-tech-connect-express-registration-2005214082299"
+  "m": "Design it. Print it. Take it Home! Join us these school holidays for an exciting 3D Printing Workshop.",
+  "u": "https://www.eventbrite.com.au/e/school-holiday-workshop-3d-printing-8-years-tickets-2005114198544"
+ },
+ {
+  "n": "Musical Mayhem: Science of Sound (5-12 years)",
+  "d": "2027-01-14",
+  "t": "11:00 am",
+  "s": "North Sydney",
+  "v": "Stanton Library, Level 1",
+  "c": "Workshop",
+  "p": null,
+  "m": "Join the science experts from Fizzics Education to learn all about the Science of Sound in this fun and educational show!",
+  "u": "https://www.eventbrite.com.au/e/musical-mayhem-science-of-sound-5-12-years-tickets-2003590284476"
  },
  {
   "n": "Sydney AI meetup - Emerging Technologies and Market Trends",
@@ -66,70 +110,70 @@
   "u": "https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066"
  },
  {
-  "n": "Tech Networking Event by Startup Valley Sydney",
-  "d": "2027-01-22",
-  "t": "6:00 pm",
-  "s": "The Rocks",
-  "v": "Harbour View Hotel",
-  "c": "Networking",
-  "p": null,
-  "m": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
-  "u": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2002930722709"
- },
- {
-  "n": "Sydney Monthly Social Tech Meetup",
-  "d": "2027-01-28",
-  "t": "5:30 pm",
-  "s": "Newtown",
-  "v": "Mountain Goat Newtown",
-  "c": "Networking",
-  "p": null,
-  "m": "For all techies including students, those in the industry as a developer/engineer/data scientist/AI/anything else, and tech hobbyist.",
-  "u": "https://www.eventbrite.com.au/e/sydney-monthly-social-tech-meetup-tickets-1996364634362"
- },
- {
-  "n": "AI, Beyond Software",
-  "d": "2027-02-11",
-  "t": "1:30 pm",
-  "s": "Kensington",
-  "v": "Michael Crouch Innovation Centre",
-  "c": "Conference",
-  "p": null,
-  "m": "Learn how to use AI to bring physical products to life, from e-readers to self-watering plant pots.",
-  "u": "https://www.eventbrite.com.au/e/ai-beyond-software-tickets-2004936514085"
- },
- {
-  "n": "Sydney STEM Women Graduate Careers Event",
-  "d": "2027-03-05",
+  "n": "English Tech Chat: Make Your Smartphone Work for You",
+  "d": "2027-02-05",
   "t": "1:00 pm",
-  "s": "Sydney",
-  "v": "ICC Sydney",
-  "c": "Conference",
+  "s": "Kogarah",
+  "v": "Clive James Kogarah Library and Service Centre",
+  "c": "Workshop",
   "p": null,
-  "m": "FREE careers event for students and recent graduates to network with fantastic graduate employers!",
-  "u": "https://www.eventbrite.co.uk/e/sydney-stem-women-graduate-careers-event-tickets-2005782073175"
+  "m": "Make your smartphone easier to use with simple accessibility settings, voice typing and personalised notifications.",
+  "u": "https://www.eventbrite.com.au/e/english-tech-chat-make-your-smartphone-work-for-you-tickets-2005434674095"
  },
  {
-  "n": "Smart City Expo Sydney, Aus",
-  "d": "2027-04-13",
-  "t": "10:00 am",
-  "s": "Sydney",
-  "v": "Sydney",
-  "c": "Expo",
-  "p": null,
-  "m": "Architect the Cognitive City! Join Smart City Expo Sydney 2026 to explore AI, Cyber & Digital Twins with global leaders. #SmartCity #Sydney",
-  "u": "https://www.eventbrite.com/e/smart-city-expo-sydney-aus-tickets-1998630772442"
- },
- {
-  "n": "Global Conference on AI in Education, Learning Technologies & Distance Edu",
-  "d": "2027-04-24",
-  "t": "10:00 am",
-  "s": "Sydney",
-  "v": "Mercure Sydney",
+  "n": "3D Magic",
+  "d": "2027-02-10",
+  "t": "10:30 am",
+  "s": "Kensington",
+  "v": "MCIC Maker Space (G19)",
   "c": "Conference",
   "p": null,
-  "m": "Explore AI-driven education, innovative learning technologies and distance education with global experts in Sydney, Australia.",
-  "u": "https://www.eventbrite.com/e/global-conference-on-ai-in-education-learning-technologies-distance-edu-tickets-2005677019958"
+  "m": "Got an idea you’d love to 3D print? Learn to design it in Autodesk Fusion",
+  "u": "https://www.eventbrite.com.au/e/3d-magic-tickets-2004337993895"
+ },
+ {
+  "n": "AI & Tech Networking Event in Sydney by Ascent Valley",
+  "d": "2027-02-19",
+  "t": "6:00 pm",
+  "s": "Surry Hills",
+  "v": "The Winery",
+  "c": "Networking",
+  "p": null,
+  "m": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Sydney",
+  "u": "https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-ascent-valley-tickets-2006230251689"
+ },
+ {
+  "n": "Startup & Business Networking in Sydney",
+  "d": "2027-02-19",
+  "t": "6:00 pm",
+  "s": "Surry Hills",
+  "v": "The Winery",
+  "c": "Networking",
+  "p": null,
+  "m": "Sydney startup & business networking: connect with founders, investors & entrepreneurs. Build partnerships and scale your business.",
+  "u": "https://www.eventbrite.com/e/startup-business-networking-in-sydney-tickets-2006230249683"
+ },
+ {
+  "n": "Startup Tech & AI Networking in Sydney",
+  "d": "2027-02-19",
+  "t": "6:00 pm",
+  "s": "Surry Hills",
+  "v": "The Winery",
+  "c": "Networking",
+  "p": null,
+  "m": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Sydney.",
+  "u": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-sydney-tickets-2006230250686"
+ },
+ {
+  "n": "AI Engineering Summit Sydney",
+  "d": "2027-03-17",
+  "t": "9:00 am",
+  "s": "Sydney",
+  "v": "Rydges World Square Hotel",
+  "c": "Conference",
+  "p": null,
+  "m": "One day, one stage in Sydney: engineers who ship AI to production share real systems, real failures and zero vendor pitches.",
+  "u": "https://www.eventbrite.com/e/ai-engineering-summit-sydney-tickets-1995177889777"
  },
  {
   "n": "Sydney Tech Week",
