@@ -1,27 +1,5 @@
 [
  {
-  "n": "FRI 18 DEC - INT GUEST DJ TERRY @ WAO SUPERCLUB",
-  "d": "2026-12-18",
-  "t": "9:30 pm",
-  "s": "Sydney",
-  "v": "ivy precinct",
-  "c": "Tech",
-  "p": null,
-  "m": "AUSTRALIA'S BIGGEST CLUB BRAND presents SYDNEY’S BIGGEST FRIDAY NIGHT",
-  "u": "https://www.eventbrite.com.au/e/fri-18-dec-int-guest-dj-terry-wao-superclub-tickets-2004981979072"
- },
- {
-  "n": "Business Networking Night",
-  "d": "2026-12-18",
-  "t": "6:30 pm",
-  "s": "Sydney",
-  "v": "Zeta Bar",
-  "c": "Networking",
-  "p": null,
-  "m": "Expand your network. Connect with the right people and unlock new opportunities.",
-  "u": "https://www.eventbrite.com.au/e/business-networking-night-tickets-2005230456274"
- },
- {
   "n": "Only Tunes Allowed x Lost Signal - House Music All Night Long (Sydney Tour)",
   "d": "2026-12-19",
   "t": "10:00 am",
@@ -110,15 +88,26 @@
   "u": "https://www.eventbrite.com.au/e/boat-party-lucky-presents-new-year-first-sunrise-house-techno-tickets-2001186957059"
  },
  {
-  "n": "School Holiday Workshop: 3D Printing (8 years+)",
-  "d": "2027-01-13",
-  "t": "10:30 am",
-  "s": "Hurstville",
-  "v": "Hurstville Library and Service Centre",
+  "n": "School Holidays: Where the Mirrors Grow",
+  "d": "2027-01-15",
+  "t": "10:00 am",
+  "s": "Ashfield",
+  "v": "Ashfield Library",
   "c": "Workshop",
   "p": null,
-  "m": "Design it. Print it. Take it Home! Join us these school holidays for an exciting 3D Printing Workshop.",
-  "u": "https://www.eventbrite.com.au/e/school-holiday-workshop-3d-printing-8-years-tickets-2005114198544"
+  "m": "Explore light, reflection and the surprising science of mirrors through story-led, hands-on investigation.",
+  "u": "https://www.eventbrite.com.au/e/school-holidays-where-the-mirrors-grow-tickets-2003753376288"
+ },
+ {
+  "n": "School Holidays: Bubble Show",
+  "d": "2027-01-20",
+  "t": "10:30 am",
+  "s": "Ashfield",
+  "v": "Ashfield Town Hall",
+  "c": "Workshop",
+  "p": null,
+  "m": "Join Professor Bubbles and learn about the science of elasticity.",
+  "u": "https://www.eventbrite.com.au/e/school-holidays-bubble-show-tickets-2003385045601"
  },
  {
   "n": "Sydney AI meetup - Emerging Technologies and Market Trends",
@@ -130,6 +119,17 @@
   "p": null,
   "m": "Join us in person to explore emerging AI tech and market trends shaping the future in Sydney.",
   "u": "https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066"
+ },
+ {
+  "n": "NSW Built Environment pre-election forum",
+  "d": "2027-02-17",
+  "t": "9:00 am",
+  "s": "Sydney",
+  "v": "State Library of New South Wales",
+  "c": "Talk",
+  "p": null,
+  "m": "We'll hear from the parties and independents to see what it actually takes to deliver better homes, streets, parks and infrastructure.",
+  "u": "https://www.eventbrite.com.au/e/nsw-built-environment-pre-election-forum-tickets-2007036799094"
  },
  {
   "n": "AI & Tech Networking Event in Sydney by Ascent Valley",
@@ -165,17 +165,6 @@
   "u": "https://www.eventbrite.co.uk/e/sydney-stem-women-graduate-careers-event-tickets-2005782073175"
  },
  {
-  "n": "GameSpace",
-  "d": "2027-03-10",
-  "t": "5:00 pm",
-  "s": "Hurstville",
-  "v": "headspace Hurstville",
-  "c": "High Tech",
-  "p": null,
-  "m": "GameSpace is a free, inclusive social group where young people can connect, make friends and have fun through gaming and group activities.",
-  "u": "https://www.eventbrite.com.au/e/gamespace-tickets-2006904170398"
- },
- {
   "n": "AI Engineering Summit Sydney",
   "d": "2027-03-17",
   "t": "9:00 am",
@@ -207,5 +196,16 @@
   "p": null,
   "m": "AUSTRALIA'S LARGEST TECH EVENT. Data Centres ┃ AI ┃ Enterprise Tech. 9-10 November 2027. www.sydneytechexpo.com | www.techweek.sydney",
   "u": "https://www.eventbrite.com.au/e/sydney-tech-expo-tickets-1990778812017"
+ },
+ {
+  "n": "The Enterprise Tech, Cloud & AI Expo",
+  "d": "2027-11-09",
+  "t": "9:00 am",
+  "s": "Sydney",
+  "v": "ICC Sydney",
+  "c": "Expo",
+  "p": null,
+  "m": "The Enterprise Tech, Cloud & AI Expo ICC Sydney, 9-10 November 2027",
+  "u": "https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980"
  }
 ]
