@@ -1,5 +1,16 @@
 [
  {
+  "n": "Double Bay Tech Connect Express",
+  "d": "2027-01-14",
+  "t": "11:00 am",
+  "s": "Double Bay",
+  "v": "Woollahra Library at Double Bay",
+  "c": "Workshop",
+  "p": null,
+  "m": "Tech Connect is a free, 20 minute, one-on-one tech support service provided by library volunteers for those with limited digital experience.",
+  "u": "https://www.eventbrite.com.au/e/double-bay-tech-connect-express-registration-2005212823534"
+ },
+ {
   "n": "Watsons Bay Tech Connect Express",
   "d": "2027-01-15",
   "t": "2:00 pm",
@@ -86,17 +97,6 @@
   "p": null,
   "m": "For all techies including students, those in the industry as a developer/engineer/data scientist/AI/anything else, and tech hobbyist.",
   "u": "https://www.eventbrite.com.au/e/sydney-monthly-social-tech-meetup-tickets-1996364634362"
- },
- {
-  "n": "AI, Beyond Software Workshop",
-  "d": "2027-02-11",
-  "t": "1:30 pm",
-  "s": "Kensington",
-  "v": "Michael Crouch Innovation Centre",
-  "c": "Conference",
-  "p": null,
-  "m": "Learn how to use AI to bring physical products to life, from e-readers to self-watering plant pots.",
-  "u": "https://www.eventbrite.com.au/e/ai-beyond-software-workshop-tickets-2004936514085"
  },
  {
   "n": "Sydney STEM Women Graduate Careers Event",
